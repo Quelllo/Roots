@@ -1,0 +1,22 @@
+{
+  "name": "Roots - Where Stories Take Root",
+  "short_name": "Roots",
+  "description": "Bold, purposeful design experiences that drive real impact",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eaeaea",
+  "theme_color": "#5d3a5d",
+  "icons": [
+    {
+      "src": "/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
+

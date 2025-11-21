@@ -1,0 +1,36 @@
+# Roots Website - Development Guidelines
+
+## Design Philosophy
+- Follow fold7.com's design principles: high-impact visuals, minimalist navigation, modular grids, storytelling
+- Keep solutions simple and avoid fancy abstractions
+- Use common, minimal-viable approaches
+
+## Brand Colors
+- Deep Purple: #5d3a5d (primary)
+- Light Grey: #eaeaea (backgrounds)
+- Accent Yellow: #fff56e (CTAs, highlights)
+
+## Typography
+- Headings: Inter (bold, modern sans-serif)
+- Body: Source Sans 3 (complementary)
+
+## Code Standards
+- Use Tailwind CSS utility classes
+- Custom components in style.css @layer
+- Smooth transitions: cubic-bezier(0.4, 0, 0.2, 1)
+- Accessibility-first: ARIA labels, semantic HTML, keyboard navigation
+- SEO optimized: meta tags, Open Graph, proper structure
+
+## File Organization
+- HTML pages in root
+- Assets in public/
+- Styles in src/style.css
+- Scripts in src/main.js
+
+## Interaction Patterns
+- Hover states on all interactive elements
+- Smooth scrolling and page transitions
+- Staggered animations for visual interest
+- Respect prefers-reduced-motion
+- Focus-visible styles for keyboard users
+

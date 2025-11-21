@@ -1,0 +1,416 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Source+Sans+3:wght@300;400;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-light-grey text-gray-900 font-body;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold;
+  }
+}
+
+@layer components {
+  .nav-link {
+    @apply text-gray-700 hover:text-deep-purple transition-colors duration-300 text-sm uppercase tracking-wider;
+  }
+  
+  .hero-title {
+    @apply text-6xl md:text-8xl font-display font-black leading-none text-deep-purple;
+  }
+  
+  .section-title {
+    @apply text-4xl md:text-6xl font-display font-black text-deep-purple mb-6;
+  }
+  
+  .card {
+    @apply bg-white p-8 rounded-sm shadow-sm hover:shadow-xl transition-all duration-500 transform hover:-translate-y-1;
+  }
+  
+  .btn-primary {
+    @apply bg-deep-purple text-white px-8 py-4 rounded-sm font-display font-bold uppercase tracking-wider hover:bg-opacity-90 transition-all duration-300;
+  }
+  
+  .btn-accent {
+    @apply bg-accent-yellow text-deep-purple px-8 py-4 rounded-sm font-display font-bold uppercase tracking-wider hover:bg-opacity-90 transition-all duration-300;
+  }
+
+  /* Hero CTA Button - fold7-inspired with dramatic hover */
+  .cta-hero {
+    @apply bg-accent-yellow text-deep-purple px-12 py-6 rounded-sm font-display font-black text-xl uppercase tracking-wider shadow-2xl;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    transform: translateY(0);
+  }
+  
+  .cta-hero:hover {
+    @apply bg-deep-purple text-accent-yellow shadow-[0_20px_60px_rgba(93,58,93,0.4)];
+    transform: translateY(-4px) scale(1.05);
+  }
+
+  /* Hero Text Shadow for depth */
+  .hero-text-shadow {
+    text-shadow: 
+      0 4px 8px rgba(93, 58, 93, 0.1),
+      0 8px 16px rgba(93, 58, 93, 0.1);
+  }
+
+  /* Portfolio Grid - fold7-inspired */
+  .portfolio-grid {
+    @apply grid gap-6 md:gap-8;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+
+  @media (min-width: 768px) {
+    .portfolio-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .portfolio-tile-large {
+      grid-column: span 2;
+      grid-row: span 2;
+    }
+    
+    .portfolio-tile-wide {
+      grid-column: span 2;
+    }
+  }
+
+  /* Portfolio Tile Base */
+  .portfolio-tile {
+    @apply relative overflow-hidden rounded-sm cursor-pointer;
+    min-height: 400px;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .portfolio-tile-large {
+    min-height: 600px;
+  }
+
+  .portfolio-tile-medium {
+    min-height: 400px;
+  }
+
+  .portfolio-tile-wide {
+    min-height: 500px;
+  }
+
+  /* Portfolio Image */
+  .portfolio-image {
+    @apply absolute inset-0 w-full h-full;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .portfolio-image img {
+    @apply w-full h-full object-cover;
+  }
+
+  /* Zoom effect on hover */
+  .portfolio-tile:hover .portfolio-image {
+    transform: scale(1.08);
+  }
+
+  /* Portfolio Overlay - Deep Purple */
+  .portfolio-overlay {
+    @apply absolute inset-0 flex items-end p-8 md:p-12;
+    background: linear-gradient(
+      to top,
+      rgba(93, 58, 93, 0.95) 0%,
+      rgba(93, 58, 93, 0.85) 50%,
+      rgba(93, 58, 93, 0) 100%
+    );
+    opacity: 0;
+    transition: opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .portfolio-tile:hover .portfolio-overlay {
+    opacity: 1;
+  }
+
+  /* Portfolio Content */
+  .portfolio-content {
+    transform: translateY(30px);
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1) 0.1s;
+  }
+
+  .portfolio-tile:hover .portfolio-content {
+    transform: translateY(0);
+  }
+
+  /* Service Cards - Three Column Layout */
+  .service-card {
+    @apply bg-white p-8 md:p-10 rounded-sm shadow-sm;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  .service-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .service-card:hover {
+    @apply shadow-xl;
+    transform: translateY(-8px);
+  }
+
+  /* Service Icon Wrapper */
+  .service-icon-wrapper {
+    @apply w-20 h-20 bg-deep-purple/10 rounded-sm flex items-center justify-center mb-6;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .service-card:hover .service-icon-wrapper {
+    @apply bg-deep-purple;
+    transform: rotate(5deg) scale(1.1);
+  }
+
+  /* Service Icon */
+  .service-icon {
+    @apply w-10 h-10 text-deep-purple;
+    transition: color 0.4s ease;
+  }
+
+  .service-card:hover .service-icon {
+    @apply text-white;
+  }
+
+  /* Our Process Button */
+  .btn-process {
+    @apply bg-deep-purple text-white px-10 py-5 rounded-sm font-display font-black text-lg uppercase tracking-wider shadow-lg;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .btn-process:hover {
+    @apply bg-accent-yellow text-deep-purple shadow-2xl;
+    transform: translateY(-4px) scale(1.05);
+  }
+
+  /* Team Cards */
+  .team-card {
+    @apply bg-white rounded-sm shadow-sm overflow-hidden;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .team-card:hover {
+    @apply shadow-2xl;
+    transform: translateY(-8px);
+  }
+
+  /* Team Photo Wrapper */
+  .team-photo-wrapper {
+    @apply relative w-full aspect-square overflow-hidden bg-gradient-to-br from-deep-purple/10 to-deep-purple/5;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .team-card:hover .team-photo-wrapper {
+    @apply from-deep-purple to-deep-purple/80;
+  }
+
+  /* Team Photo Placeholder */
+  .team-photo-placeholder {
+    @apply w-full h-full flex items-center justify-center text-deep-purple/30;
+    transition: all 0.5s ease;
+  }
+
+  .team-card:hover .team-photo-placeholder {
+    @apply text-white/90;
+    transform: scale(1.1);
+  }
+
+  /* When using real images */
+  .team-photo-wrapper img {
+    @apply w-full h-full object-cover;
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .team-card:hover .team-photo-wrapper img {
+    transform: scale(1.1);
+  }
+
+  /* Team Info */
+  .team-info {
+    @apply p-6;
+  }
+
+  /* Contact Form - fold7-inspired minimal styling */
+  .contact-form {
+    @apply w-full;
+  }
+
+  .form-group {
+    @apply relative;
+  }
+
+  .form-label {
+    @apply block text-white/90 text-sm font-display font-semibold uppercase tracking-wider mb-2;
+  }
+
+  .form-input {
+    @apply w-full px-5 py-4 bg-white text-gray-900 rounded-sm border-2 border-transparent;
+    @apply font-body text-base placeholder:text-gray-400;
+    @apply focus:outline-none focus:border-accent-yellow focus:ring-0;
+    transition: all 0.3s ease;
+  }
+
+  .form-input:focus {
+    @apply shadow-lg;
+  }
+
+  textarea.form-input {
+    @apply resize-none;
+  }
+
+  /* Submit Button - Accent Yellow */
+  .btn-submit {
+    @apply bg-accent-yellow text-deep-purple px-8 py-5 rounded-sm font-display font-black text-lg uppercase tracking-wider;
+    @apply flex items-center justify-center gap-3 shadow-xl;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .btn-submit:hover {
+    @apply bg-white shadow-2xl;
+    transform: translateY(-4px) scale(1.02);
+  }
+
+  .btn-submit:active {
+    transform: translateY(-2px) scale(1);
+  }
+
+  /* Social Icons */
+  .social-icon {
+    @apply w-12 h-12 bg-white/10 rounded-sm flex items-center justify-center text-white;
+    @apply hover:bg-accent-yellow hover:text-deep-purple;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .social-icon:hover {
+    transform: translateY(-4px) rotate(5deg);
+  }
+
+  /* Map Container */
+  .map-container {
+    @apply relative;
+    min-height: 250px;
+  }
+
+  /* Footer Styles */
+  .footer-link {
+    @apply text-white/80 hover:text-accent-yellow transition-colors duration-300;
+  }
+
+  .footer-social-icon {
+    @apply w-10 h-10 bg-white/10 rounded-sm flex items-center justify-center text-white;
+    @apply hover:bg-accent-yellow hover:text-deep-purple;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .footer-social-icon:hover {
+    transform: translateY(-3px);
+  }
+
+  .footer-social-icon:focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent-yellow;
+  }
+}
+
+/* Smooth page transitions */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Respect user preferences for reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Focus visible styles for accessibility */
+*:focus-visible {
+  @apply outline-2 outline-offset-2 outline-accent-yellow;
+}
+
+/* Skip to main content link for keyboard navigation */
+.skip-to-main {
+  @apply sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50;
+  @apply bg-accent-yellow text-deep-purple px-6 py-3 rounded-sm font-display font-bold;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Page transitions */
+.page-transition {
+  transition: opacity 0.3s ease-in-out;
+}
+
+/* Grid overlay effect (subtle) */
+.grid-overlay {
+  background-image: 
+    linear-gradient(rgba(93, 58, 93, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(93, 58, 93, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+/* Animated gradient background */
+@keyframes gradient {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient 15s ease infinite;
+}
+
+/* Floating animation for background shapes */
+@keyframes float {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(30px, -30px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+}
+
+@keyframes float-delayed {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(-30px, 30px) scale(0.9);
+  }
+  66% {
+    transform: translate(20px, -20px) scale(1.1);
+  }
+}
+
+.animate-float {
+  animation: float 20s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float-delayed 25s ease-in-out infinite;
+  animation-delay: 2s;
+}
+
