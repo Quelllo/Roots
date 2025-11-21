@@ -1,3 +1,10 @@
+import { initializeAllComponents } from './components-init.js'
+
+// Initialize all Shadcn UI components
+document.addEventListener('DOMContentLoaded', () => {
+  initializeAllComponents()
+})
+
 // Mobile menu toggle
 const menuToggle = document.getElementById('menu-toggle');
 const mobileMenu = document.getElementById('mobile-menu');

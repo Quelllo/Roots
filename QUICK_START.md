@@ -88,7 +88,7 @@ Mobile Nav: Hamburger menu → Full-screen overlay
 
 ## 🎯 Key Features
 
-✅ fold7.com-inspired design  
+✅ High-impact, modern design  
 ✅ Full responsive (mobile/tablet/desktop)  
 ✅ Accessibility compliant (WCAG 2.1 AA)  
 ✅ SEO optimized (Open Graph, Twitter Cards)  

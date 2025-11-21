@@ -5,6 +5,40 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --background: 234 40% 92%; /* light-grey */
+    --foreground: 288 25% 29%; /* deep-purple */
+ 
+    --card: 0 0% 100%;
+    --card-foreground: 288 25% 29%;
+ 
+    --popover: 0 0% 100%;
+    --popover-foreground: 288 25% 29%;
+ 
+    --primary: 288 25% 29%; /* deep-purple */
+    --primary-foreground: 0 0% 100%;
+ 
+    --secondary: 234 40% 92%; /* light-grey */
+    --secondary-foreground: 288 25% 29%;
+ 
+    --muted: 234 20% 96%;
+    --muted-foreground: 288 15% 45%;
+ 
+    --accent: 55 100% 71%; /* accent-yellow */
+    --accent-foreground: 288 25% 29%;
+ 
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+ 
+    --border: 288 15% 85%;
+    --input: 288 15% 85%;
+    --ring: 55 100% 71%; /* accent-yellow for focus */
+ 
+    --radius: 0.25rem; /* Small radius for modern look */
+  }
+}
+
+@layer base {
   body {
     @apply bg-light-grey text-gray-900 font-body;
   }
@@ -39,7 +73,7 @@
     @apply bg-accent-yellow text-deep-purple px-8 py-4 rounded-sm font-display font-bold uppercase tracking-wider hover:bg-opacity-90 transition-all duration-300;
   }
 
-  /* Hero CTA Button - fold7-inspired with dramatic hover */
+  /* Hero CTA Button - dramatic hover */
   .cta-hero {
     @apply bg-accent-yellow text-deep-purple px-12 py-6 rounded-sm font-display font-black text-xl uppercase tracking-wider shadow-2xl;
     transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
@@ -58,7 +92,7 @@
       0 8px 16px rgba(93, 58, 93, 0.1);
   }
 
-  /* Portfolio Grid - fold7-inspired */
+  /* Portfolio Grid */
   .portfolio-grid {
     @apply grid gap-6 md:gap-8;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -237,7 +271,7 @@
     @apply p-6;
   }
 
-  /* Contact Form - fold7-inspired minimal styling */
+  /* Contact Form - minimal styling */
   .contact-form {
     @apply w-full;
   }
@@ -412,5 +446,82 @@ html {
 .animate-float-delayed {
   animation: float-delayed 25s ease-in-out infinite;
   animation-delay: 2s;
+}
+
+/* Ripple effect for buttons */
+.ripple {
+  position: absolute;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.6);
+  pointer-events: none;
+  transform: scale(0);
+  animation: ripple-animation 0.6s ease-out;
+}
+
+@keyframes ripple-animation {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+/* Enhanced button styles with Shadcn integration */
+button {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Improved focus states for accessibility */
+*:focus-visible {
+  outline: 2px solid hsl(var(--accent));
+  outline-offset: 2px;
+}
+
+/* Smooth transitions for all interactive elements */
+a, button, input, textarea, select {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Better shadow system */
+.shadow-soft {
+  box-shadow: 0 2px 8px rgba(93, 58, 93, 0.08), 0 1px 4px rgba(93, 58, 93, 0.06);
+}
+
+.shadow-medium {
+  box-shadow: 0 4px 16px rgba(93, 58, 93, 0.12), 0 2px 8px rgba(93, 58, 93, 0.08);
+}
+
+.shadow-strong {
+  box-shadow: 0 8px 32px rgba(93, 58, 93, 0.16), 0 4px 16px rgba(93, 58, 93, 0.12);
+}
+
+/* Perfect alignment utilities */
+.align-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.align-start {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+/* Consistent spacing system */
+.section-spacing {
+  padding: 6rem 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .section-spacing {
+    padding: 8rem 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-spacing {
+    padding: 10rem 3rem;
+  }
 }
 

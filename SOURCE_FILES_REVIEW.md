@@ -4,7 +4,7 @@
 
 **Project Name**: Roots - Where Stories Take Root  
 **Type**: Creative Studio Website  
-**Design Philosophy**: fold7.com-inspired (high-impact visuals, minimalist navigation, modular grids)  
+**Design Philosophy**: High-impact visuals, minimalist navigation, modular grids  
 **Framework**: Vite + Tailwind CSS  
 **Status**: ✅ Production Ready  
 
@@ -289,7 +289,7 @@ export default {
 
 6. 🖼️ WORK SECTION (#work)
    ├─ "Selected Work" heading
-   └─ Portfolio Grid (fold7-inspired)
+   └─ Portfolio Grid
       ├─ Bloom Co (Large tile, 2x2) → case-study-1.html
       ├─ Tech Summit 2024 (Medium) → case-study-2.html
       ├─ Urban Roots (Medium) → case-study-3.html
@@ -324,7 +324,6 @@ export default {
    │  └─ Connect (Email, phone, social icons)
    └─ Footer bottom
       ├─ Copyright © 2025
-      ├─ fold7.com attribution
       └─ Privacy Policy | Terms of Service
 ```
 
@@ -526,7 +525,7 @@ Custom Fonts: 2 (Inter, Source Sans 3)
 ✅ Accessibility compliance (WCAG 2.1 AA)  
 ✅ SEO optimization  
 ✅ Smooth microinteractions  
-✅ fold7-inspired design throughout  
+✅ High-impact design throughout  
 ✅ Contact form with validation  
 ✅ Footer with full navigation  
 ✅ Documentation complete  

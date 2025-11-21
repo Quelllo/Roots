@@ -1,6 +1,6 @@
 # Roots
 
-A modern, visually dynamic website inspired by fold7.com's design philosophy.
+A modern, visually dynamic website with high-impact design and bold visual storytelling.
 
 **A complete, production-ready creative studio website featuring:**
 - 🎨 Full-width hero with animated backgrounds
@@ -14,7 +14,7 @@ A modern, visually dynamic website inspired by fold7.com's design philosophy.
 
 ## Design Reference
 
-**fold7.com is the primary reference for design and UX**—this site emulates its:
+**Design Philosophy**—this site features:
 - High-impact visuals
 - Minimalist navigation
 - Modular grids
@@ -121,7 +121,7 @@ The "What We Do" section features three service columns:
 
 ## Portfolio Section
 
-The Work section features a fold7-inspired portfolio grid with:
+The Work section features a portfolio grid with:
 
 - **Large visual tiles** in varying sizes (large, medium, wide)
 - **Hover effects**: Smooth zoom (1.08x scale) on portfolio images
@@ -144,7 +144,7 @@ Each project has a detailed case study page including:
 
 The "Let's Grow Something Great" section features a comprehensive contact experience:
 
-### Centered Form (fold7-inspired)
+### Centered Form
 - **Minimalist inputs**: Name, email, and message fields
 - **White/light background fields** on deep purple section
 - **Accent yellow submit button** with hover effects:
@@ -207,7 +207,6 @@ The footer provides comprehensive site navigation and connection points:
 
 ### Footer Bottom
 - Copyright notice with current year
-- fold7.com attribution
 - Privacy Policy and Terms links
 - Responsive flex layout
 
@@ -224,7 +223,7 @@ The footer provides comprehensive site navigation and connection points:
 - 🎨 Custom Tailwind theme with brand colors
 - 📱 Fully responsive design
 - ⚡ Smooth page transitions and animations
-- 🎯 fold7-inspired visual storytelling
+- 🎯 High-impact visual storytelling
 - 🚀 Fast development with Vite
 
 ### Sections
@@ -238,7 +237,7 @@ The footer provides comprehensive site navigation and connection points:
 - 📄 Detailed case study pages (brief, process, visuals, results)
 - 🎨 Deep purple overlays on project hover
 - 🔄 Smooth fade transitions throughout
-- 📧 Contact form with minimal fold7-style inputs
+- 📧 Contact form with minimal, clean inputs
 - 🗺️ Contact info, social icons, and optional map embed
 - 🎯 Engaging CTA buttons with hover transformations
 - ✅ Form validation and success feedback
